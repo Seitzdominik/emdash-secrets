@@ -1,0 +1,41 @@
+{
+  "name": "emdash-secrets",
+  "version": "0.1.0",
+  "description": "Geheimnisse (Passwörter, API-Schlüssel) für EmDash-Plugins verschlüsselt speichern: AES-256-GCM, Schlüssel per HKDF aus EMDASH_ENCRYPTION_KEY, ohne Abhängigkeiten.",
+  "type": "module",
+  "main": "src/index.ts",
+  "exports": {
+    ".": "./src/index.ts",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "!src/**/__tests__",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc -p ."
+  },
+  "keywords": [
+    "emdash",
+    "encryption",
+    "secrets",
+    "aes-gcm",
+    "hkdf"
+  ],
+  "author": "Seitz Dominik Visuals",
+  "license": "GPL-2.0-or-later",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Seitzdominik/emdash-secrets.git"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "typescript": "^5.9.3",
+    "vitest": "^5.1.2"
+  }
+}
