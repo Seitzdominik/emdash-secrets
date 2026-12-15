@@ -161,6 +161,7 @@ export function createSecretBox(options: SecretBoxOptions): SecretBox {
  */
 export async function readEnv(name: string): Promise<string | undefined> {
 	try {
+		// @ts-ignore: Modul gibt es nur im Worker; Typen nicht vorausgesetzt (auch beim Typcheck in Projekten)
 		const mod = (await import(/* @vite-ignore */ "cloudflare:workers")) as { env?: Record<string, unknown> };
 		const v = mod.env?.[name];
 		if (typeof v === "string" && v) return v;
