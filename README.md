@@ -69,6 +69,8 @@ Weitere Helfer:
 |---|---|---|---|
 | emdash-commerce 0.4 (Mollie) | `emdash-commerce` | `commerce:mollie-keys` | `commerce:mollie-keys:test` / `:live` |
 | emdash-smtp 0.1 | `emdash-smtp` | `smtp:password` | `smtp:password\|<host>\|<benutzer>` |
+| emdash-forms (Turnstile-Secret) | `emdash-forms` | `forms:turnstile` | |
+| emdash-forms (HMACs, nur Signatur) | `emdash-forms` | `forms:token`, `forms:submit-call`, `forms:ticket`, `forms:ip`, `forms:email`, `forms:recipient` | – |
 
 Das Format ist mit emdash-commerce 0.4 identisch; ein Test öffnet einen dort erzeugten Wert.
 
