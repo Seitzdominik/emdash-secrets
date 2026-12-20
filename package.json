@@ -1,6 +1,6 @@
 {
   "name": "emdash-secrets",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Geheimnisse (Passwörter, API-Schlüssel) für EmDash-Plugins verschlüsselt speichern: AES-256-GCM, Schlüssel per HKDF aus EMDASH_ENCRYPTION_KEY, ohne Abhängigkeiten.",
   "type": "module",
   "main": "src/index.ts",

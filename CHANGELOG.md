@@ -1,5 +1,19 @@
 # Changelog
 
+## 0.2.0 (2026-12-20)
+
+Schlüsselwechsel wie in EmDash 1.7 (Sicherheitsprüfung SE-1). Nur Ergänzungen, Format `v1` unverändert.
+
+- `EMDASH_ENCRYPTION_KEY` als Komma-Liste: der erste Eintrag verschlüsselt, die Kennung im Wert wählt beim Öffnen
+  den passenden Eintrag. Jeder Eintrag wird abgeleitet wie in 0.1 der ganze Wert, Werte aus 0.1 bleiben also
+  lesbar, solange ihr Schlüssel in der Liste steht. Nichts wird beim Lesen neu verschlüsselt.
+- Einzelschlüssel ohne Komma: unverändert wie 0.1 (auch die Mindestlänge). In einer Liste mit mehreren Einträgen
+  braucht jeder mindestens 16 Zeichen, sonst `InvalidEncryptionKeyError` (nur mit Position).
+- War unter 0.1 schon eine Liste gesetzt, wird der ganze Text zusätzlich zum Lesen probiert (nie zum Verschlüsseln).
+- `createSecretBox({ secret })` nimmt auch ein Array. Neu: `box.isPrimary()`, `parseEncryptionKeys()`,
+  `readEncryptionKeys()`, `encryptionKeyStatus()`. `isOwn()` heißt jetzt „mit einem der Schlüssel lesbar“.
+- Tests mit Werten, die mit 0.1 erzeugt wurden (Einzelschlüssel und Komma-Liste, nur Testschlüssel).
+
 ## 0.1.0 (2026-12-15)
 
 Erste Fassung, ausgelagert aus der Mollie-Schlüssel-Verschlüsselung von `emdash-commerce` 0.4.
