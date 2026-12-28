@@ -1,5 +1,9 @@
 # Changelog
 
+## Noch ohne Version
+
+- In der LICENSE stand der Name eines anderen Pakets. Die Lizenz selbst (GPL-2.0-or-later) ist unverändert.
+
 ## 0.2.0 (2026-12-20)
 
 Schlüsselwechsel wie in EmDash 1.7 (Sicherheitsprüfung SE-1). Nur Ergänzungen, Format `v1` unverändert.
